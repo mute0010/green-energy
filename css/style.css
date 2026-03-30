@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+/* body font */
+body {
+    font-family: 'Open Sans,' sans-serif;
+    font-size: 0.75rem;
+    line-height: 1.5;
+    color: #333333;
+    max-width: 60rem;
+    margin: 0 auto;
+    background-color:#f8f9fa; ;
+}
+
+/* Heading font */
+h1{
+    font-family: 'Crimson Text,' serif;
+} 
+
+/* Image */
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Header, Masthead,main, footer */
+header,
+.masthead,
+main,
+footer {
+    padding: 2rem;
+}
+
+header {
+    background-color:#1b4332;; 
+}
+
+/* Navigation */
+
+nav ul {
+    list-style: none;
+}
+nav li {
+    margin-bottom: 1rem;
+}
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+/* Masthead */
+.masthead {
+    background-image: url("../img/image\ copy.png");
+    background-size: cover;
+    background-position: center;
+
+    background-color: rgba(0,0,0,0.45);
+    background-blend-mode: darken;
+
+    padding: 4rem 2rem;
+}
+
+.masthead h1{
+    margin-bottom: 1.1rem;
+    font-size: 1.8rem;
+}
+.masthead h1,
+.masthead p {
+    color: white;
+}
+
+.buttons {
+    margin: 2rem 0;
+}
+.buttons button {
+  display: block;
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border: none;
+  background-color: #95d5b2;
+  cursor: pointer;
+}
+#active-button {
+    background-color: #2d6a4f;
+    color: white;
+}
+
+#content h1 {
+    margin-bottom: 1rem;
+}
+
+#content img {
+    margin-bottom: 1rem;
+}
+
+#content p {
+    margin-bottom: 2rem;
+}
+
+footer {
+    background-color: #1b4332;
+    text-align: center;
+}
+
+footer a {
+    color: white;
+    font-size: 1.3rem;
+    margin: 0 0.5rem;
+}
+
+@media screen and (min-width: 30rem) {
+    body {
+        font-size: 1rem;
+    }
+
+    nav li {
+        display: inline-block;
+        margin-right: 2rem;
+        margin-bottom: 0;
+    }
+
+    .buttons button {
+        display: inline-block;
+        width: auto;
+        margin-right: 1rem;
+    }
+
+    #content img {
+        width: 25%;
+        float: left;
+        margin-right: 1rem;
+    }
+
+    #content::after {
+        content: "";
+        display: block;
+        clear: both;
+    }
+}
